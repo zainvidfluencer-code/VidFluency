@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
+      { url: publicAsset("/favicon.svg"), type: "image/svg+xml", sizes: "any" },
       { url: publicAsset("/favicon.ico"), sizes: "48x48" },
-      { url: publicAsset("/favicon.svg"), type: "image/svg+xml" },
       { url: publicAsset("/icon-192.png"), type: "image/png", sizes: "192x192" },
     ],
     shortcut: publicAsset("/favicon.ico"),
