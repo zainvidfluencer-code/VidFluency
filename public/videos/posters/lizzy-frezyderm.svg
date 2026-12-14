@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 800" role="img" aria-labelledby="title desc">
+  <title id="title">Temporary poster for Lizzy's Frezyderm video</title>
+  <desc id="desc">Abstract dark placeholder poster. Replace it with a frame from the approved video.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#231c32"/><stop offset=".52" stop-color="#111014"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+    <linearGradient id="bottle" x2="1"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="450" height="800" fill="url(#bg)"/>
+  <rect x="15" y="15" width="420" height="770" rx="5" fill="none" stroke="#4f46e5" stroke-width="4"/>
+  <ellipse cx="225" cy="695" rx="119" ry="18" fill="#4f46e5" opacity=".18"/>
+  <path d="M194 221h62v46l32 37v329c0 20-15 36-35 36h-56c-20 0-35-16-35-36V304l32-37z" fill="#171420" stroke="url(#bottle)" stroke-width="5"/>
+  <path d="M194 221v-29h62v29" fill="none" stroke="#a78bfa" stroke-linecap="round" stroke-width="7"/>
+  <path d="M180 398h90M180 420h90" stroke="#7168e9" stroke-linecap="round" stroke-width="7" opacity=".8"/>
+</svg>

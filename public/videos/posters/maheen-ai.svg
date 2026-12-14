@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 800" role="img" aria-labelledby="title desc">
+  <title id="title">Temporary poster for Maheen's AI video</title>
+  <desc id="desc">Abstract dark placeholder poster. Replace it with a frame from the approved video.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#201a35"/><stop offset=".5" stop-color="#111014"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  </defs>
+  <rect width="450" height="800" fill="url(#bg)"/>
+  <rect x="15" y="15" width="420" height="770" rx="5" fill="none" stroke="#4f46e5" stroke-width="4"/>
+  <rect x="54" y="173" width="342" height="187" rx="9" fill="#171420" stroke="#7168e9" stroke-width="3" opacity=".85"/>
+  <path d="M81 216h174M81 250h229M81 284h132" stroke="url(#accent)" stroke-linecap="round" stroke-width="8" opacity=".7"/>
+  <circle cx="226" cy="525" r="71" fill="#171420" stroke="#4f46e5" stroke-width="3" opacity=".85"/>
+  <path d="M159 681c12-82 33-122 67-122s55 40 67 122" fill="#171420" stroke="#867cf2" stroke-width="6" opacity=".65"/>
+</svg>

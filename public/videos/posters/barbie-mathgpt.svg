@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 800" role="img" aria-labelledby="title">
+  <title id="title">Barbie Braz MathGPT video poster</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#5427d8"/>
+      <stop offset="0.42" stop-color="#211052"/>
+      <stop offset="1" stop-color="#08080b"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.58" stop-color="#08080b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#08080b" stop-opacity="0.74"/>
+    </linearGradient>
+  </defs>
+  <rect width="450" height="800" fill="url(#background)"/>
+  <rect width="450" height="800" fill="url(#light)"/>
+  <path d="M0 628c85-46 151-30 230-2s139 27 220-8v182H0z" fill="#08080b" fill-opacity="0.4"/>
+  <rect width="450" height="800" fill="url(#shade)"/>
+</svg>

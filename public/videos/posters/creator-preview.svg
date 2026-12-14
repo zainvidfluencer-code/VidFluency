@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 800" role="img" aria-labelledby="title description">
+  <title id="title">Creator video preview poster</title>
+  <desc id="description">A neutral black and blue placeholder until an approved creator video is added.</desc>
+  <rect width="450" height="800" fill="#101010"/>
+  <rect x="24" y="24" width="402" height="752" fill="none" stroke="#4F46E5" stroke-width="3"/>
+  <path d="M56 560H394" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="225" cy="300" r="76" fill="none" stroke="#4F46E5" stroke-width="2"/>
+  <path d="M214 264v72l60-36z" fill="#4F46E5"/>
+  <text x="56" y="620" fill="#fff" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">VIDEO PREVIEW</text>
+  <text x="56" y="663" fill="#bdbdbd" font-family="Arial, sans-serif" font-size="17" letter-spacing="2">CLIP COMING SOON</text>
+</svg>
