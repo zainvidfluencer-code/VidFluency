@@ -32,9 +32,13 @@ export const metadata: Metadata = {
     description: "Top-tier UGC creators. Four languages. Zero agency fees for brands.",
   },
   icons: {
-    icon: publicAsset("/favicon.svg"),
-    shortcut: publicAsset("/favicon.svg"),
-    apple: publicAsset("/vidfluencer-icon.svg"),
+    icon: [
+      { url: publicAsset("/favicon.ico"), sizes: "48x48" },
+      { url: publicAsset("/favicon.svg"), type: "image/svg+xml" },
+      { url: publicAsset("/icon-192.png"), type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: publicAsset("/favicon.ico"),
+    apple: publicAsset("/apple-touch-icon.png"),
   },
 };
 
